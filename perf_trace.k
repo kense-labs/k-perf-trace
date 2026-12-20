@@ -1,7 +1,7 @@
 namespace perf_trace;
 
 import std;
-import .internal.core;
+import .internal.perf_trace_core;
 
 struct TraceBatch {
     ok:        bool = false,
@@ -26,7 +26,7 @@ fn emit_events(starts: const i64[:], ends: const i64[:]) -> TraceBatch {
         if starts[i] < 0 || ends[i] < starts[i] {
             return TraceBatch { ok: false, rc: 1, .. };
         }
-        let d = core::span_dur(starts[i], ends[i]);
+        let d = perf_trace_core::span_dur(starts[i], ends[i]);
         tot += d;
         if d > mx { mx = d; }
     }

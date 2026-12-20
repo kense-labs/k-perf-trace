@@ -1,4 +1,4 @@
-namespace core;
+namespace perf_trace_core;
 
 import std;
 
