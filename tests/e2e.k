@@ -11,5 +11,8 @@ fn main() {
     let bad = perf_trace::emit_events(st[..], inv_e[..]);
     assert(!bad.ok && bad.rc == 1);
     assert(perf_trace::trace_diagnostic(bad.rc) == "empty trace batch or inverted event timestamps");
+    var emp: i64[>..] = [];
+    let e1 = perf_trace::emit_events(emp[..], emp[..]);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
