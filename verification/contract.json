@@ -1,0 +1,8 @@
+{
+  "scope": "时间线事件导出器，校验事件起止单调性（end >= start）与非负时间戳，计算跨度总时长与事件数。",
+  "domain": "成对事件起止时间戳组合共 36 组时间线事件导出校验。",
+  "mutant": [
+    "        if starts[i] < 0 || ends[i] < starts[i] {",
+    "        if starts[i] < 0 || ends[i] <= starts[i] {"
+  ]
+}
