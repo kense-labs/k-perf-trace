@@ -1,6 +1,6 @@
 # k-perf-trace
 
-K1185 · 时间线事件导出 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1185 · 时间线事件导出 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 时间线事件导出器，校验事件起止单调性（end >= start）与非负时间戳，计算跨度总时长与事件数。
 
@@ -11,7 +11,7 @@ K1185 · 时间线事件导出 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import perf_trace;`：
 
 ```sh
-k add kense-labs/k-perf-trace --version "^0.1.0"
+k add kense-labs/k-perf-trace --version "^0.1.1"
 k lock
 k audit
 ```
