@@ -11,12 +11,12 @@ struct TraceBatch {
     max_dur:   i64  = 0,
 }
 
-fn trace_diagnostic(rc: i64) -> const u8[:] {
+inline fn trace_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "empty trace batch or inverted event timestamps";
 }
 
-fn emit_events(starts: const i64[:], ends: const i64[:]) -> TraceBatch {
+inline fn emit_events(starts: const i64[:], ends: const i64[:]) -> TraceBatch {
     if starts.len == 0 || starts.len != ends.len {
         return TraceBatch { ok: false, rc: 1, .. };
     }
